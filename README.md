@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Playwright MCP 2026 logo" width="96"></p>
 <h1 align="center">Playwright MCP 2026</h1>
 <p align="center">Microsoft's Model Context Protocol server that lets an LLM drive a real browser through accessibility snapshots instead of screenshots</p>
+<p align="center"><b>Playwright MCP 2026 0.0.88 — free download for Windows 10 and Windows 11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -174,6 +175,14 @@ Both are interfaces to the same automation engine. MCP loads tool schemas and ac
 Both were captured on 30 December 2026 at 1440 by 900 in a Chromium window: the repository page at github.com/microsoft/playwright-mcp, and the same page scrolled to the README section with the project description, key features and requirements.
 
 </details>
+
+<details>
+<summary>Where can I download Playwright MCP 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Playwright MCP 2026 0.0.88 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: playwright mcp 2026 free download, playwright mcp 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
