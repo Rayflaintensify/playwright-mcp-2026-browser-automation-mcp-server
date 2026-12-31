@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_playwright-mcp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_playwright-mcp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Playwright MCP is a Model Context Protocol server from Microsoft's Playwright team that gives a language model control over a real browser. Instead of feeding the model screenshots and asking it to guess pixel coordinates, the server reads Playwright's accessibility tree and returns a structured snapshot of the page: roles, names, states and refs. The model clicks by ref, so actions are deterministic and no vision model is required. The repository at github.com/microsoft/playwright-mcp had 41,686 stars and 3,714 forks on 30 December 2026, was last pushed on 28 December 2026, and is licensed Apache-2.0. The npm package @playwright/mcp sits at version 0.0.88, published 17 December 2026, with 8,707,213 downloads in the week of 23 to 29 December 2026.
@@ -27,7 +27,7 @@ The server ships 72 browser_* tools in the default build and more behind opt-in 
 ![README section of the Playwright MCP repository: description of the MCP server, the Playwright MCP vs Playwright CLI comparison, key features and requirements](screenshots/playwright-mcp-2026-2.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_playwright-mcp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_playwright-mcp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -189,7 +189,7 @@ Use the download button on this page — it opens the Playwright MCP 2026 0.0.88
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_playwright-mcp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_playwright-mcp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
